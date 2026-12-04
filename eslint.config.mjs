@@ -96,7 +96,10 @@ export default tseslint.config(
       "react/prop-types": "off",
       // No string literals in components: every visible string comes from the
       // hr and en message catalogues (build guide section 8).
-      "react/jsx-no-literals": ["error", { noStrings: true, ignoreProps: true }],
+      "react/jsx-no-literals": [
+        "error",
+        { noStrings: true, ignoreProps: true, allowedStrings: ["+", "−", "×", "·"] },
+      ],
     },
   },
   {

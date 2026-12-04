@@ -1,5 +1,6 @@
 import { Button, TextField } from "@aidea/ui";
 import { getTranslations } from "next-intl/server";
+import Link from "next/link";
 import { LanguageSwitch } from "@/components/language-switch";
 
 export default async function SignInPage() {
@@ -38,6 +39,13 @@ export default async function SignInPage() {
               {t("submit")}
             </Button>
           </form>
+
+          <Link
+            href="/demo"
+            className="mt-4 flex min-h-11 items-center justify-center rounded-md bg-brand-700 px-4 text-sm font-medium text-white hover:bg-brand-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700"
+          >
+            {t("openDemo")}
+          </Link>
         </div>
       </main>
     </div>

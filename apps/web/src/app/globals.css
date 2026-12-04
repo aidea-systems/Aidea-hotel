@@ -17,6 +17,12 @@
   --color-danger: #b91c1c;
   --color-notice-bg: #fef3c7;
   --color-notice-ink: #78350f;
+  --color-good-bg: #dcfce7;
+  --color-good-ink: #14532d;
+  --color-bad-bg: #fee2e2;
+  --color-bad-ink: #7f1d1d;
+  --color-info-bg: #dbeafe;
+  --color-info-ink: #1e3a8a;
 }
 
 body {

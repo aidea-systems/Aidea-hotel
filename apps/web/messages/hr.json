@@ -9,7 +9,8 @@
     "email": "E-pošta",
     "password": "Lozinka",
     "submit": "Prijavi se",
-    "unavailable": "Prijava još nije omogućena. Korisnički računi dolaze u sljedećoj fazi razvoja."
+    "unavailable": "Prijava još nije omogućena. Korisnički računi dolaze u sljedećoj fazi razvoja.",
+    "openDemo": "Otvori demo"
   },
   "LanguageSwitch": {
     "label": "Jezik",
@@ -26,5 +27,171 @@
   },
   "Loading": {
     "label": "Učitavanje…"
+  },
+  "Demo": {
+    "platform": "AIDEA",
+    "banner": "Demo s izmišljenim podacima. Ništa se ne sprema u bazu; osvježavanje stranice vraća početno stanje.",
+    "reset": "Vrati početno stanje",
+    "products": {
+      "label": "Proizvodi platforme",
+      "hotel": "Hotel",
+      "restaurant": "Restoran",
+      "cafe": "Kafić",
+      "soon": "Uskoro"
+    },
+    "nav": {
+      "label": "Moduli",
+      "dashboard": "Pregled",
+      "inventory": "Zalihe",
+      "procurement": "Nabava",
+      "housekeeping": "Domaćinstvo",
+      "maintenance": "Održavanje"
+    },
+    "units": {
+      "pcs": "kom",
+      "roll": "rola",
+      "bottle": "boca",
+      "pair": "par"
+    },
+    "dashboard": {
+      "title": "Pregled",
+      "description": "Ključni pokazatelji hotela na jednom mjestu. Pločice vode u module.",
+      "occupancy": "Popunjenost",
+      "rooms": "Zauzete sobe",
+      "adr": "ADR",
+      "revpar": "RevPAR",
+      "inventoryValue": "Vrijednost zaliha",
+      "openOrders": "Otvorene narudžbe",
+      "roomsToClean": "Sobe za čišćenje",
+      "openWorkOrders": "Otvoreni radni nalozi",
+      "source": {
+        "pms": "Izvor: PMS (demo)",
+        "stock": "Izvor: zalihe",
+        "procurement": "Izvor: nabava",
+        "housekeeping": "Izvor: domaćinstvo",
+        "maintenance": "Izvor: održavanje"
+      },
+      "alerts": {
+        "title": "Upozorenja",
+        "none": "Nema upozorenja.",
+        "lowStock": "artikala ispod minimalne zalihe",
+        "pendingApprovals": "zahtjeva čeka odobrenje",
+        "openWorkOrders": "otvorenih radnih naloga"
+      }
+    },
+    "inventory": {
+      "title": "Zalihe",
+      "description": "Stanje po artiklu, zaprimanje i izdavanje. Izdavanje ispod nule nije dopušteno.",
+      "showLow": "Samo ispod minimuma",
+      "showAll": "Prikaži sve",
+      "item": "Artikl",
+      "onHand": "Na stanju",
+      "min": "Minimum",
+      "value": "Vrijednost",
+      "status": "Status",
+      "actions": "Radnje",
+      "low": "Ispod minimuma",
+      "ok": "U redu",
+      "receive": "Zaprimi 10",
+      "issue": "Izdaj 1",
+      "noLow": "Nijedan artikl nije ispod minimuma.",
+      "movements": "Zadnja kretanja",
+      "noMovements": "Još nema kretanja. Zaprimite ili izdajte artikl.",
+      "type": {
+        "receipt": "Primka",
+        "issue": "Izdatnica",
+        "consumption": "Potrošnja u sobi"
+      }
+    },
+    "procurement": {
+      "title": "Nabava",
+      "description": "Od prijedloga do zaprimanja: zahtjev, odobrenje, narudžba, primka.",
+      "suggest": "Predloži iz niskih zaliha",
+      "lowCount": "Artikala ispod minimuma: {count}",
+      "number": "Broj",
+      "lines": "Stavke",
+      "total": "Ukupno",
+      "statusLabel": "Status",
+      "actions": "Radnje",
+      "approve": "Odobri",
+      "reject": "Odbij",
+      "order": "Naruči",
+      "receive": "Zaprimi robu",
+      "status": {
+        "pending": "Čeka odobrenje",
+        "approved": "Odobreno",
+        "rejected": "Odbijeno",
+        "ordered": "Naručeno",
+        "received": "Zaprimljeno"
+      }
+    },
+    "housekeeping": {
+      "title": "Domaćinstvo",
+      "description": "Odaberite sobu, potvrdite potrošnju prema standardu i označite sobu čistom.",
+      "room": "Soba {number}",
+      "occupants": "Gostiju: {count}",
+      "pick": "Odaberite sobu s popisa.",
+      "type": {
+        "standard": "Standard",
+        "deluxe": "Deluxe",
+        "suite": "Apartman"
+      },
+      "status": {
+        "dirty": "Prljava",
+        "in_progress": "Čišćenje u tijeku",
+        "clean": "Čista",
+        "inspected": "Pregledana"
+      },
+      "cleaning": {
+        "checkout": "Čišćenje nakon odlaska",
+        "stayover": "Čišćenje tijekom boravka"
+      },
+      "consumption": "Potrošnja",
+      "consumptionHint": "Upisano prema standardu. Promijenite samo iznimke.",
+      "less": "Manje: {item}",
+      "more": "Više: {item}",
+      "start": "Započni",
+      "complete": "Završi sobu",
+      "inspect": "Potvrdi pregled",
+      "ready": "Soba je spremna za recepciju.",
+      "variance": "Odstupanje potrošnje",
+      "noVariance": "Još nema završenih soba.",
+      "item": "Artikl",
+      "expected": "Očekivano",
+      "actual": "Stvarno",
+      "difference": "Razlika"
+    },
+    "maintenance": {
+      "title": "Održavanje",
+      "description": "Prijavite kvar i vodite radni nalog od prijave do potvrde.",
+      "report": "Prijava kvara",
+      "what": "Opis",
+      "where": "Lokacija",
+      "room": "Soba {number}",
+      "priorityLabel": "Prioritet",
+      "submit": "Prijavi kvar",
+      "number": "Broj",
+      "statusLabel": "Status",
+      "actions": "Radnje",
+      "priority": {
+        "low": "Nizak",
+        "normal": "Normalan",
+        "high": "Visok"
+      },
+      "status": {
+        "new": "Novo",
+        "assigned": "Dodijeljeno",
+        "in_progress": "U tijeku",
+        "done": "Završeno",
+        "verified": "Potvrđeno"
+      },
+      "advance": {
+        "new": "Otvori",
+        "assigned": "Dodijeli",
+        "in_progress": "Započni rad",
+        "done": "Završi",
+        "verified": "Potvrdi"
+      }
+    }
   }
 }

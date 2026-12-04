@@ -9,7 +9,8 @@
     "email": "Email",
     "password": "Password",
     "submit": "Sign in",
-    "unavailable": "Sign-in is not enabled yet. User accounts arrive in the next development milestone."
+    "unavailable": "Sign-in is not enabled yet. User accounts arrive in the next development milestone.",
+    "openDemo": "Open the demo"
   },
   "LanguageSwitch": {
     "label": "Language",
@@ -26,5 +27,171 @@
   },
   "Loading": {
     "label": "Loading…"
+  },
+  "Demo": {
+    "platform": "AIDEA",
+    "banner": "Demo with made-up data. Nothing is saved to a database; reloading the page restores the starting state.",
+    "reset": "Reset demo",
+    "products": {
+      "label": "Platform products",
+      "hotel": "Hotel",
+      "restaurant": "Restaurant",
+      "cafe": "Cafe",
+      "soon": "Coming soon"
+    },
+    "nav": {
+      "label": "Modules",
+      "dashboard": "Dashboard",
+      "inventory": "Inventory",
+      "procurement": "Procurement",
+      "housekeeping": "Housekeeping",
+      "maintenance": "Maintenance"
+    },
+    "units": {
+      "pcs": "pcs",
+      "roll": "rolls",
+      "bottle": "bottles",
+      "pair": "pairs"
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "description": "The hotel's key figures in one place. Tiles lead into the modules.",
+      "occupancy": "Occupancy",
+      "rooms": "Occupied rooms",
+      "adr": "ADR",
+      "revpar": "RevPAR",
+      "inventoryValue": "Inventory value",
+      "openOrders": "Open orders",
+      "roomsToClean": "Rooms to clean",
+      "openWorkOrders": "Open work orders",
+      "source": {
+        "pms": "Source: PMS (demo)",
+        "stock": "Source: stock",
+        "procurement": "Source: procurement",
+        "housekeeping": "Source: housekeeping",
+        "maintenance": "Source: maintenance"
+      },
+      "alerts": {
+        "title": "Alerts",
+        "none": "No alerts.",
+        "lowStock": "items below minimum stock",
+        "pendingApprovals": "requests waiting for approval",
+        "openWorkOrders": "open work orders"
+      }
+    },
+    "inventory": {
+      "title": "Inventory",
+      "description": "Stock per item, receiving and issuing. Issuing below zero is refused.",
+      "showLow": "Below minimum only",
+      "showAll": "Show all",
+      "item": "Item",
+      "onHand": "On hand",
+      "min": "Minimum",
+      "value": "Value",
+      "status": "Status",
+      "actions": "Actions",
+      "low": "Below minimum",
+      "ok": "OK",
+      "receive": "Receive 10",
+      "issue": "Issue 1",
+      "noLow": "No item is below its minimum.",
+      "movements": "Latest movements",
+      "noMovements": "No movements yet. Receive or issue an item.",
+      "type": {
+        "receipt": "Receipt",
+        "issue": "Issue",
+        "consumption": "Room consumption"
+      }
+    },
+    "procurement": {
+      "title": "Procurement",
+      "description": "From suggestion to receipt: request, approval, order, goods received.",
+      "suggest": "Suggest from low stock",
+      "lowCount": "Items below minimum: {count}",
+      "number": "Number",
+      "lines": "Lines",
+      "total": "Total",
+      "statusLabel": "Status",
+      "actions": "Actions",
+      "approve": "Approve",
+      "reject": "Reject",
+      "order": "Place order",
+      "receive": "Receive goods",
+      "status": {
+        "pending": "Waiting for approval",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "ordered": "Ordered",
+        "received": "Received"
+      }
+    },
+    "housekeeping": {
+      "title": "Housekeeping",
+      "description": "Pick a room, confirm consumption against the standard and mark the room clean.",
+      "room": "Room {number}",
+      "occupants": "Guests: {count}",
+      "pick": "Pick a room from the list.",
+      "type": {
+        "standard": "Standard",
+        "deluxe": "Deluxe",
+        "suite": "Suite"
+      },
+      "status": {
+        "dirty": "Dirty",
+        "in_progress": "Cleaning in progress",
+        "clean": "Clean",
+        "inspected": "Inspected"
+      },
+      "cleaning": {
+        "checkout": "Checkout clean",
+        "stayover": "Stayover clean"
+      },
+      "consumption": "Consumption",
+      "consumptionHint": "Pre-filled from the standard. Change only the exceptions.",
+      "less": "Less: {item}",
+      "more": "More: {item}",
+      "start": "Start",
+      "complete": "Complete room",
+      "inspect": "Confirm inspection",
+      "ready": "The room is ready for the front desk.",
+      "variance": "Consumption variance",
+      "noVariance": "No rooms completed yet.",
+      "item": "Item",
+      "expected": "Expected",
+      "actual": "Actual",
+      "difference": "Difference"
+    },
+    "maintenance": {
+      "title": "Maintenance",
+      "description": "Report a fault and follow the work order from report to verification.",
+      "report": "Report a fault",
+      "what": "Description",
+      "where": "Location",
+      "room": "Room {number}",
+      "priorityLabel": "Priority",
+      "submit": "Report fault",
+      "number": "Number",
+      "statusLabel": "Status",
+      "actions": "Actions",
+      "priority": {
+        "low": "Low",
+        "normal": "Normal",
+        "high": "High"
+      },
+      "status": {
+        "new": "New",
+        "assigned": "Assigned",
+        "in_progress": "In progress",
+        "done": "Done",
+        "verified": "Verified"
+      },
+      "advance": {
+        "new": "Open",
+        "assigned": "Assign",
+        "in_progress": "Start work",
+        "done": "Finish",
+        "verified": "Verify"
+      }
+    }
   }
 }
