@@ -2,6 +2,41 @@
 
 One entry per session, newest first. Each entry follows `BUILD_GUIDE.md` 9.4. The "Next" of the newest entry is where the following session starts.
 
+## 2026-12-04 (later): clickable demo, database paused
+
+Branch `demo/clickable-prototype`, on top of `m0/foundation`.
+
+**Change of direction from the human:** AIDEA is to be one platform with Hotel, Restaurant and Cafe as parts that share a database. The platform domain model is being built separately, so the database is not used here for now. What is wanted now is a page on localhost with working buttons.
+
+### Done
+
+- `/demo` with five screens on made-up, in-memory data: dashboard, inventory (receive, issue, low-stock filter, movement log), procurement (suggest from low stock, approve, reject, order, receive into stock), housekeeping (pick a room, consumption pre-filled from the standard, complete, inspect, variance table), maintenance (report a fault, advance the work order). Croatian and English. A product strip shows Hotel active with Restaurant and Cafe as placeholders.
+- The sign-in screen has an "Otvori demo" button.
+- `pnpm verify` and CI no longer include the database tests.
+
+### Not done
+
+- Nothing is saved. Reloading the page restores the starting data.
+- The demo state lives in `apps/web/src/demo` and is not the domain model. It should be replaced, not extended, when the platform model exists.
+- M1 (tenancy, RLS, audit) is on hold until the shared platform model is available.
+
+### Evidence
+
+| Command           | Result                                      |
+| ----------------- | ------------------------------------------- |
+| `pnpm verify`     | see the final report of the session         |
+| `pnpm test`       | 35 passed (14 new tests for the demo state) |
+| `playwright test` | 22 passed: 11 tests on desktop and phone    |
+
+### Questions
+
+1. Where is the platform domain model being built, and when can this repository read it? M1 depends on it.
+2. Should this repository become the platform monorepo (Hotel, Restaurant, Cafe as apps over shared packages), or stay Hotel-only and consume the platform as a dependency?
+
+### Next
+
+Review the demo with the human and collect what should change. Then, once the platform model exists, re-plan M1 against it.
+
 ## 2026-12-04: M0 Foundation
 
 Branch `m0/foundation`, branched from `main`. No remote, so nothing is pushed and no pull request exists.

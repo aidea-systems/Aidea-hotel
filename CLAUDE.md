@@ -32,7 +32,7 @@ Operations and cost-control layer that sits beside a hotel's PMS: stock, room co
 | Seed demo data                          | `pnpm db:seed`                                      |
 | Generate DB types                       | `pnpm db:types`                                     |
 
-`pnpm db:*` needs Docker. Database tests fail (they are never skipped) when the database is not running.
+The database is not used for now (see `docs/DECISIONS.md`, 2026-12-04): the shared AIDEA platform model is being built separately. `pnpm verify` does not run database tests. `/demo` is a clickable prototype on in-memory data in `apps/web/src/demo`; it is not the domain model.
 
 ## Package map
 

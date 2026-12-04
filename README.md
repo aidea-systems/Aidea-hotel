@@ -25,7 +25,7 @@ pnpm db:start        # needs Docker; first run downloads images
 pnpm dev
 ```
 
-Open http://localhost:3000. You get the sign-in screen in Croatian with a language switch. http://localhost:3000/api/health reports the app version and whether the database answers.
+Open http://localhost:3000 and press **Otvori demo** for the clickable demo (made-up data, nothing saved, no database needed). You get the sign-in screen in Croatian with a language switch. http://localhost:3000/api/health reports the app version and whether the database answers.
 
 Without Docker, skip `pnpm db:start` and clear `DATABASE_URL` in `apps/web/.env.local`. The app runs, and the health endpoint reports the database as `not_configured`.
 
