@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Tailwind scans this app by default; the shared components live outside it. */
+@source "../../../../packages/ui/src";
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --color-canvas: #f4f5f7;
+  --color-surface: #ffffff;
+  --color-surface-muted: #eef0f3;
+  --color-ink: #111827;
+  --color-ink-muted: #4b5563;
+  --color-line: #6b7280;
+  --color-brand-700: #1d4ed8;
+  --color-brand-800: #1e40af;
+  --color-danger: #b91c1c;
+  --color-notice-bg: #fef3c7;
+  --color-notice-ink: #78350f;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}

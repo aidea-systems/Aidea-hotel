@@ -1,0 +1,30 @@
+{
+  "App": {
+    "name": "AIDEA Hotel OS",
+    "description": "Operativno upravljanje i kontrola troškova za hotele."
+  },
+  "SignIn": {
+    "title": "Prijava",
+    "subtitle": "Prijavite se svojim korisničkim računom.",
+    "email": "E-pošta",
+    "password": "Lozinka",
+    "submit": "Prijavi se",
+    "unavailable": "Prijava još nije omogućena. Korisnički računi dolaze u sljedećoj fazi razvoja."
+  },
+  "LanguageSwitch": {
+    "label": "Jezik",
+    "hr": "Hrvatski",
+    "en": "English"
+  },
+  "Errors": {
+    "title": "Nešto je pošlo po zlu",
+    "description": "Stranicu nije moguće prikazati. Pokušajte ponovno.",
+    "retry": "Pokušaj ponovno",
+    "notFoundTitle": "Stranica nije pronađena",
+    "notFoundDescription": "Tražena stranica ne postoji ili je premještena.",
+    "backToSignIn": "Natrag na prijavu"
+  },
+  "Loading": {
+    "label": "Učitavanje…"
+  }
+}

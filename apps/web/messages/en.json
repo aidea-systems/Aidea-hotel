@@ -1,0 +1,30 @@
+{
+  "App": {
+    "name": "AIDEA Hotel OS",
+    "description": "Operations and cost control for hotels."
+  },
+  "SignIn": {
+    "title": "Sign in",
+    "subtitle": "Sign in with your user account.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "unavailable": "Sign-in is not enabled yet. User accounts arrive in the next development milestone."
+  },
+  "LanguageSwitch": {
+    "label": "Language",
+    "hr": "Hrvatski",
+    "en": "English"
+  },
+  "Errors": {
+    "title": "Something went wrong",
+    "description": "This page could not be shown. Please try again.",
+    "retry": "Try again",
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "The page you asked for does not exist or has moved.",
+    "backToSignIn": "Back to sign-in"
+  },
+  "Loading": {
+    "label": "Loading…"
+  }
+}
