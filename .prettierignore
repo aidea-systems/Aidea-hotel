@@ -1,0 +1,20 @@
+pnpm-lock.yaml
+node_modules
+.next
+dist
+coverage
+playwright-report
+test-results
+
+# Read-only inputs: never reformatted (build guide 9.2)
+docs/PRD.md
+docs/BUILD_GUIDE.md
+
+# Generated
+packages/db/src/generated
+docs/METRICS.md
+supabase/.temp
+supabase/.branches
+
+# Large generated-then-maintained table: padding it makes every edit a whole-table diff
+docs/FEATURE_CLASSIFICATION.md

@@ -1,0 +1,9 @@
+{
+  // Root-level TypeScript only: tool configs, scripts and end-to-end tests.
+  // Each app and package has its own tsconfig.json.
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "include": ["*.ts", "scripts/**/*.ts", "e2e/**/*.ts"]
+}
