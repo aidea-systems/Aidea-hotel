@@ -4,7 +4,7 @@ One entry per session, newest first. Each entry follows `BUILD_GUIDE.md` 9.4. Th
 
 ## 2026-12-04: M0 Foundation
 
-Branch `m0/foundation`, 13 commits on top of `main`. No remote, so nothing is pushed and no pull request exists.
+Branch `m0/foundation`, branched from `main`. No remote, so nothing is pushed and no pull request exists.
 
 ### Done
 
