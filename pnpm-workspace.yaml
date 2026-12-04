@@ -8,3 +8,9 @@ onlyBuiltDependencies:
   - sharp
   - supabase
   - unrs-resolver
+
+# These ship prebuilt binaries through optional dependencies and work without
+# their install scripts.
+ignoredBuiltDependencies:
+  - "@parcel/watcher"
+  - "@swc/core"
