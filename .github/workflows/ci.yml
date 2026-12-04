@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: verify + e2e
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # The local Supabase Postgres started below. Local-only credentials.
+      DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:54322/postgres
+      APP_VERSION: ${{ github.sha }}
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      # Decision D7: database tests run against a real, disposable Postgres with
+      # the migrations applied. Only the database is needed for `pnpm verify`.
+      - name: Start local database
+        run: >-
+          pnpm supabase start
+          --exclude gotrue,realtime,storage-api,imgproxy,kong,mailpit,postgrest,postgres-meta,studio,edge-runtime,logflare,vector,supavisor
+
+      # The same command developers run locally (build guide section 8).
+      - run: pnpm verify
+
+      - name: Install Playwright browser
+        run: pnpm exec playwright install --with-deps chromium
+
+      - run: pnpm e2e
+
+      - name: Upload Playwright report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 7
+          if-no-files-found: ignore
